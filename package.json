@@ -1,0 +1,13 @@
+{
+  "name": "berastore-api-9ccc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack production-ready REST API for an e-commerce platform with Bera's requirements.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
